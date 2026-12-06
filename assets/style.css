@@ -107,3 +107,5 @@ footer .fine{border-top:1px solid #23372f;margin-top:2rem;padding-top:1rem;font-
   section{padding:3.5rem 0}.float.a,.float.b{position:static;display:inline-block;margin:.5rem .5rem 0 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}}
+.stat-grid.five{grid-template-columns:repeat(5,1fr)}
+@media(max-width:1000px){.stat-grid.five{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
