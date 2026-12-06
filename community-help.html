@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -48,8 +48,16 @@
 
 <section><div class="wrap split">
 <div><h2>Request help</h2><p>Free for local environmental, conservation, and climate-focused organizations. Capacity is limited while we're starting out, so we'll prioritize projects with the clearest community benefit.</p>
-<p><a class="btn" href="get-involved.html#request">Submit a request</a></p></div>
+<p><a class="btn" href="#request">Submit a request</a></p></div>
 <div class="callout"><strong>Our approach</strong><p style="margin:.4rem 0 0">We prefer open, low-cost tools that you fully control, so you're never locked in or dependent on us.</p></div>
+</div></section>
+<section class="tint compact"><div class="wrap">
+<div id="request"><h2>Apply for Technology Assistance</h2>
+<form id="f2" data-subject="Technology Assistance request">
+<label>Organization<input name="Organization" required></label><label>Your name<input name="Name" required autocomplete="name"></label><label>Email<input name="Email" type="email" required autocomplete="email"></label><label>What do you need help with?<textarea name="Request" required placeholder="A website, a data project, AI tools..."></textarea></label>
+<button class="btn" type="submit">Send</button>
+<p style="font-size:.85rem;color:var(--muted);margin:0">This opens your email app with the message ready to send.</p></form>
+</div>
 </div></section>
 
 </main>

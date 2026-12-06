@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +25,7 @@
 <div class="page-head"><div class="wrap"><span class="badge">Free classes</span><h1>Learn to code with climate data.</h1>
 <p class="lead">Hands-on, beginner-friendly workshops. Every class is free and you only need a laptop and a browser.</p></div></div>
 <section><div class="wrap">
-<div class="section-head"><h2>Class series</h2><p>Dates and locations are announced to our mailing list first. <a href="get-involved.html">Join it here.</a></p></div>
+<div class="section-head"><h2>Class series</h2><p>Dates and locations are announced to our mailing list first. <a href="#updates">Join it here.</a></p></div>
 <div class="cards">
 <article class="card"><span class="tag ">Start here</span><h3>Data Detective: Finding Free Environmental Data</h3><p>Learn where trustworthy open data lives and how to read it before you analyze it.</p><ul><li>Public sources for weather, air, water, and emissions</li><li>Reading data dictionaries and units</li><li>Spotting misleading data</li></ul><p style="margin-top:1rem;font-size:.9rem"><strong>Level:</strong> Beginner</p></article>
 <article class="card"><span class="tag sky">Coding</span><h3>Python for Climate Charts</h3><p>Write your first code. Load a dataset and make clear charts with pandas and matplotlib.</p><ul><li>Using free notebooks in your browser (no installs)</li><li>Loading CSV files, filtering, averaging</li><li>Line, bar, and map-style charts</li></ul><p style="margin-top:1rem;font-size:.9rem"><strong>Level:</strong> Beginner</p></article>
@@ -45,7 +45,15 @@
 <details><summary>Do I need to know how to code?</summary><p>No. Our starter classes assume zero experience.</p></details>
 <details><summary>Who can attend?</summary><p>Anyone in our community: students, retirees, career changers, and members of local environmental groups. [Add any age guidelines.]</p></details>
 <details><summary>Can my group host a class?</summary><p>Yes. <a href="get-involved.html">Contact us</a> and we'll work out the details.</p></details>
-<p style="margin-top:1.5rem"><a class="btn" href="get-involved.html">Get notified about the next class</a></p>
+<p style="margin-top:1.5rem"><a class="btn" href="#updates">Get notified about the next class</a></p>
+</div></section>
+<section class="tint compact"><div class="wrap">
+<div id="updates"><h2>Get class updates</h2>
+<form id="f1" data-subject="Class updates signup">
+<label>Name<input name="Name" required autocomplete="name"></label><label>Email<input name="Email" type="email" required autocomplete="email"></label><label>I'm interested in<select name="Interest"><option>Free classes</option><option>Volunteering</option><option>Both</option></select></label>
+<button class="btn" type="submit">Send</button>
+<p style="font-size:.85rem;color:var(--muted);margin:0">This opens your email app with the message ready to send.</p></form>
+</div>
 </div></section>
 
 </main>
