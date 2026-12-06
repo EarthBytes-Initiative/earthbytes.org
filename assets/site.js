@@ -1,0 +1,23 @@
+// Footer year
+var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
+
+// Forms: open the visitor's email app with the message prefilled (no backend needed).
+document.querySelectorAll('form[data-subject]').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var lines=[];
+    new FormData(f).forEach(function(v,k){lines.push(k+': '+v)});
+    location.href='mailto:hello@earthbytes.org?subject='+encodeURIComponent(f.dataset.subject)+
+      '&body='+encodeURIComponent(lines.join('\n'));
+  });
+});
+
+// Hero chart: draw the line in on load
+var line=document.getElementById('hero-line');
+if(line && !matchMedia('(prefers-reduced-motion: reduce)').matches && line.getTotalLength){
+  var L=line.getTotalLength();
+  line.style.strokeDasharray=L; line.style.strokeDashoffset=L;
+  line.getBoundingClientRect();
+  line.style.transition='stroke-dashoffset 1.6s ease-out';
+  line.style.strokeDashoffset=0;
+}
