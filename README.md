@@ -1,3 +1,10 @@
 # earthbytes.org
-Official Website for EarthBytes
-coming soon
+Official website for EarthBytes, a nonprofit offering free data/coding classes and tech help for local environmental organizations.
+
+Plain static HTML/CSS/JS (no build step), served by GitHub Pages.
+
+- `index.html`, `classes.html`, `community-help.html`, `about.html`, `get-involved.html`, `404.html`
+- `assets/style.css`, `assets/site.js`
+
+## To finish before launch
+Search for `[` placeholders (city, founder bio, nonprofit status, age guidelines) and confirm `hello@earthbytes.org` works. Forms open the visitor's email app; swap in a form service later if desired.
