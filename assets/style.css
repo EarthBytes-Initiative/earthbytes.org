@@ -109,3 +109,6 @@ footer .fine{border-top:1px solid #23372f;margin-top:2rem;padding-top:1rem;font-
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}}
 .stat-grid.five{grid-template-columns:repeat(5,1fr)}
 @media(max-width:1000px){.stat-grid.five{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.support-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;align-content:center}
+.support-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1.1rem .8rem 2.8rem;font-weight:500;position:relative}
+.support-list li::before{content:"✓";position:absolute;left:1rem;top:50%;transform:translateY(-50%);width:1.4rem;height:1.4rem;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font-size:.8rem;display:grid;place-items:center}
