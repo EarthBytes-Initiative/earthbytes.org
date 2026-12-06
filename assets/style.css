@@ -127,3 +127,6 @@ section .wrap > p{max-width:none}
 .story-figs figcaption{font-size:.78rem}
 main > section:first-child{padding-top:3rem}
 .hero{padding-top:4rem}
+section.compact{padding:2.25rem 0}
+main > section.compact:first-child{padding-top:3rem}
+section.compact h2{margin-bottom:.4em}
