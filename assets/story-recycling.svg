@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Three home recycling bins: paper, plastics and glass">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3f3ec"/><stop offset="1" stop-color="#cfe8dd"/></linearGradient>
+<g id="arrows" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-14 8 L-4 -10 L4 -4"/><path d="M-4 -10 L-9 -12"/>
+<path d="M2 -12 L14 4 L6 6"/><path d="M14 4 L16 -1"/>
+<path d="M12 12 L-8 12 L-4 6"/><path d="M-8 12 L-5 17"/></g></defs>
+<rect width="480" height="300" rx="20" fill="url(#bg)"/>
+<circle cx="410" cy="55" r="26" fill="#f6d77a"/>
+<path d="M0 250 H480 V300 H0Z" fill="#b8d9c8"/><rect y="248" width="480" height="6" fill="#9ccbb4"/>
+<!-- bin 1 -->
+<g><path d="M52 118 H172 L162 250 H62Z" fill="#1b6fe0"/><rect x="44" y="100" width="136" height="22" rx="8" fill="#1556b0"/><rect x="100" y="94" width="24" height="8" rx="4" fill="#0f3f85"/>
+<g transform="translate(112,182) scale(1.5)"><use href="#arrows"/></g></g>
+<!-- bin 2 -->
+<g><path d="M192 118 H312 L302 250 H202Z" fill="#0b7a5f"/><rect x="184" y="100" width="136" height="22" rx="8" fill="#075c47"/><rect x="240" y="94" width="24" height="8" rx="4" fill="#04402f"/>
+<g transform="translate(252,182) scale(1.5)"><use href="#arrows"/></g></g>
+<!-- bin 3 -->
+<g><path d="M332 118 H452 L442 250 H342Z" fill="#7a8a93"/><rect x="324" y="100" width="136" height="22" rx="8" fill="#5b6a73"/><rect x="380" y="94" width="24" height="8" rx="4" fill="#3f4b52"/>
+<g transform="translate(392,182) scale(1.5)"><use href="#arrows"/></g></g>
+<!-- bottle and paper dropping in -->
+<g transform="rotate(-18 120 52)"><rect x="108" y="30" width="22" height="46" rx="8" fill="#7fd0e8" stroke="#3aa6c4" stroke-width="2"/><rect x="113" y="22" width="12" height="10" rx="3" fill="#3aa6c4"/></g>
+<g transform="rotate(14 262 54)"><rect x="244" y="36" width="38" height="30" rx="3" fill="#fff" stroke="#c9d6d0" stroke-width="2"/><path d="M250 46H276M250 53H276M250 60H266" stroke="#b5c3bc" stroke-width="3" stroke-linecap="round"/></g>
+</svg>
