@@ -5,8 +5,9 @@ var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear(
 document.querySelectorAll('form[data-subject]').forEach(function(f){
   f.addEventListener('submit',function(e){
     e.preventDefault();
-    var lines=[];
-    new FormData(f).forEach(function(v,k){lines.push(k+': '+v)});
+    var data={},order=[];
+    new FormData(f).forEach(function(v,k){if(!(k in data)){data[k]=[];order.push(k)}data[k].push(v)});
+    var lines=order.map(function(k){return k+': '+data[k].join(', ')});
     location.href='mailto:hello@earthbytes.org?subject='+encodeURIComponent(f.dataset.subject)+
       '&body='+encodeURIComponent(lines.join('\n'));
   });

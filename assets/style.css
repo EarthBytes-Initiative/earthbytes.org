@@ -130,3 +130,10 @@ main > section:first-child{padding-top:3rem}
 section.compact{padding:2.25rem 0}
 main > section.compact:first-child{padding-top:3rem}
 section.compact h2{margin-bottom:.4em}
+.vol-form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;margin-top:1.6rem;max-width:640px}
+.vol-form form{max-width:none}
+fieldset.checks{border:0;padding:0;margin:0;display:grid;gap:.5rem}
+fieldset.checks legend{font-weight:600;padding:0;margin-bottom:.5rem}
+label.check{display:flex;align-items:center;gap:.7rem;font-weight:500;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.75rem 1rem;cursor:pointer}
+label.check:hover{border-color:var(--primary)}
+label.check input{width:1.25rem;height:1.25rem;accent-color:var(--primary);padding:0;flex:none}
