@@ -122,3 +122,5 @@ footer .fine{border-top:1px solid #23372f;margin-top:2rem;padding-top:1rem;font-
 .story-figs img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
 .story-figs figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
 @media(max-width:520px){.story-figs{grid-template-columns:1fr}}
+section .wrap > p{max-width:none}
+.story-figs{max-width:none}
