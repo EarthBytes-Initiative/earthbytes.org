@@ -143,3 +143,4 @@ label.check input{width:1.25rem;height:1.25rem;accent-color:var(--primary);paddi
 .page-head.tight{padding:2.5rem 0 .25rem}
 .page-head.tight .lead{margin-bottom:0}
 .page-head.tight h1{margin-bottom:.2em}
+.src{font-size:.85rem;color:var(--muted)}
