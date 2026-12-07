@@ -121,7 +121,7 @@ footer .fine{border-top:1px solid #23372f;margin-top:2rem;padding-top:1rem;font-
 .story-figs img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
 .story-figs figcaption{font-size:.85rem;color:var(--muted);margin-top:.4rem}
 section .wrap > p{max-width:none}
-.story-figs{display:flex;flex-flow:row nowrap;gap:.8rem;max-width:480px;margin:1rem auto 1.5rem}
+.story-figs{display:flex;flex-flow:row nowrap;gap:.8rem;max-width:720px;margin:1rem auto 1.5rem}
 .story-figs figcaption{text-align:center}
 .story-figs figure{flex:1 1 0;min-width:0;margin:0}
 .story-figs figcaption{font-size:.78rem}
