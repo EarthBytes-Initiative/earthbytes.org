@@ -38,7 +38,7 @@ nav a.btn:hover{background:var(--primary-d);color:#fff}
 .lead{font-size:1.2rem;color:var(--muted);max-width:34em}
 .center{text-align:center}.center .lead,.center .section-head{margin-left:auto;margin-right:auto}
 
-.hero{padding:4rem 0 4.5rem;background:radial-gradient(900px 420px at 90% 0,#d6efe6 0,transparent 60%),radial-gradient(700px 400px at 0 100%,#d9ecf6 0,transparent 60%)}
+.hero{padding:3.5rem 0 3.5rem;background:radial-gradient(900px 420px at 90% 0,#d6efe6 0,transparent 60%),radial-gradient(700px 400px at 0 100%,#d9ecf6 0,transparent 60%)}
 .hero .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
 .cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.8rem 0 2.2rem}
 .mini-stats{display:flex;gap:2.5rem;flex-wrap:wrap}
@@ -55,9 +55,9 @@ nav a.btn:hover{background:var(--primary-d);color:#fff}
 .float b{display:block;font:700 1.35rem/1.1 var(--head);color:var(--primary)}
 .float.a{top:-.2rem;right:-.4rem}.float.b{bottom:0;right:2rem}
 
-section{padding:5rem 0}
+section{padding:2.25rem 0}
 section.tint{background:var(--secondary)}
-.section-head{max-width:40em;margin:0 0 2.5rem}
+.section-head{max-width:40em;margin:0 0 1.75rem}
 .section-head p{color:var(--muted);font-size:1.1rem}
 .center .section-head,.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
 
@@ -81,7 +81,7 @@ section.tint{background:var(--secondary)}
 .steps li h3{color:var(--ink);margin-bottom:.3rem}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;font:700 1rem var(--head);margin-bottom:.8rem}
 
-.page-head{padding:4.5rem 0 3rem;background:radial-gradient(800px 300px at 80% 0,#d6efe6 0,transparent 60%)}
+.page-head{padding:2.5rem 0 .25rem;background:radial-gradient(800px 300px at 80% 0,#d6efe6 0,transparent 60%)}
 .page-head h1{font-size:clamp(2.2rem,5vw,3.6rem)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 .callout{border:1px solid #bfe0d6;background:#e4f4ee;padding:1.4rem 1.6rem;border-radius:var(--radius)}
@@ -104,7 +104,7 @@ footer .fine{border-top:1px solid #23372f;margin-top:2rem;padding-top:1rem;font-
 
 @media(max-width:860px){
   .hero .grid,.split,footer .cols{grid-template-columns:1fr}
-  section{padding:3.5rem 0}.float.a,.float.b{position:static;display:inline-block;margin:.5rem .5rem 0 0}
+  section{padding:2rem 0}.float.a,.float.b{position:static;display:inline-block;margin:.5rem .5rem 0 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}}
 .stat-grid.five{grid-template-columns:repeat(5,1fr)}
