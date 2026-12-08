@@ -3,7 +3,7 @@ Official website for EarthBytes, a nonprofit offering free data and coding works
 
 Plain static HTML/CSS/JS (no build step), served by GitHub Pages.
 
-- `index.html`, `classes.html`, `community-help.html`, `about.html`, `get-involved.html`, `404.html`
+- `index.html`, `workshops.html`, `community-help.html`, `about.html`, `get-involved.html`, `404.html`
 - `assets/style.css`, `assets/site.js`
 
 ## To finish before launch
