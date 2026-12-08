@@ -1,5 +1,5 @@
 # earthbytes.org
-Official website for EarthBytes, a nonprofit offering free data/coding classes and tech help for local environmental organizations.
+Official website for EarthBytes, a nonprofit offering free data and coding workshops and tech help for local environmental organizations.
 
 Plain static HTML/CSS/JS (no build step), served by GitHub Pages.
 
