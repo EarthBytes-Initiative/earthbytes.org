@@ -12,13 +12,3 @@ document.querySelectorAll('form[data-subject]').forEach(function(f){
       '&body='+encodeURIComponent(lines.join('\n'));
   });
 });
-
-// Hero chart: draw the line in on load
-var line=document.getElementById('hero-line');
-if(line && !matchMedia('(prefers-reduced-motion: reduce)').matches && line.getTotalLength){
-  var L=line.getTotalLength();
-  line.style.strokeDasharray=L; line.style.strokeDashoffset=L;
-  line.getBoundingClientRect();
-  line.style.transition='stroke-dashoffset 1.6s ease-out';
-  line.style.strokeDashoffset=0;
-}

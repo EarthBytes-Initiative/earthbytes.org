@@ -10,104 +10,45 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b7a5f">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=76">
+<link rel="stylesheet" href="assets/style.css?v=77">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap">
 <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0b7a5f"/><path d="M6 20c3-6 7-9 12-9 4 0 6 2 8 4-2 6-7 9-12 9-4 0-7-1-8-4z" fill="#7fb069"/><rect x="9" y="19" width="3" height="4" fill="#e9b44c"/><rect x="14" y="15" width="3" height="8" fill="#e9b44c"/><rect x="19" y="17" width="3" height="6" fill="#e9b44c"/></svg><b style="font-weight:800">Earth<span>Bytes</span></b></a>
-<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="workshops.html">Free Workshops</a></li><li><a href="community-help.html">Technology Assistance</a></li><li><a href="about.html">About</a></li><li><a href="index.html#impact">Impact</a></li><li><a class="btn" href="get-involved.html">Get involved</a></li></ul></nav>
+<nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="community-help.html">Technology assistance</a></li><li><a href="about.html">About</a></li><li><a href="index.html#impact">Impact</a></li><li><a class="btn" href="get-involved.html">Get involved</a></li></ul></nav>
 </div></header>
-<main id="main">
-
-<section class="hero"><div class="wrap grid">
-<div>
-<h1>Turn open data into <span class="grad">climate action.</span></h1>
-<p class="lead">EarthBytes teaches local middle and high school students to use free environmental data, write code, and build charts, and helps local environmental groups with the technology they need.</p>
-<div class="cta"><a class="btn" href="workshops.html">See free workshops &rarr;</a><a class="btn alt" href="community-help.html">Get Technology Assistance</a></div>
-<div class="mini-stats"><div><b>$0</b><span>Cost to attend</span></div><div><b>0</b><span>Coding experience needed</span></div><div><b>100%</b><span>Open data &amp; tools</span></div></div>
-</div>
-<div class="visual">
-<div class="float a"><b>Free</b>for students</div>
-<figure class="panel" style="margin:0">
-<h3>Your first chart, in a few lines</h3>
-<svg viewBox="0 0 400 220" role="img" aria-label="Sample line chart showing a rising trend over time, drawn in a workshop exercise">
-<g stroke="#e2e0d3"><line x1="40" y1="30" x2="390" y2="30"/><line x1="40" y1="80" x2="390" y2="80"/><line x1="40" y1="130" x2="390" y2="130"/><line x1="40" y1="180" x2="390" y2="180"/></g>
-<polyline id="hero-line" fill="none" stroke="#0b7a5f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" points="40,160 75,150 110,155 145,128 180,120 215,100 250,104 285,78 320,64 355,50 390,40"/>
-<g fill="#e9b44c" stroke="#fff" stroke-width="2"><circle cx="390" cy="40" r="6"/></g>
-<g font-size="11" fill="#55645b" font-family="system-ui"><text x="40" y="202">Year 1</text><text x="350" y="202">Year 11</text><text x="4" y="34">High</text><text x="4" y="184">Low</text></g>
-</svg>
-<pre><code>import pandas as pd
-df = pd.read_csv("open_data.csv")
-df.plot(x="year", y="value")</code></pre>
-<p class="note">Illustrative sample data, not a real measurement.</p>
-</figure>
-<div class="float b"><b>Local</b>built for our community</div>
-</div>
-</div></section>
-
-<section class="tint"><div class="wrap center"><span class="badge">Our mission</span>
-<p style="font:600 clamp(1.3rem,2.6vw,1.9rem)/1.4 var(--head);letter-spacing:-.01em;max-width:34em;margin:0 auto">We are building the next generation of environmental problem solvers by empowering South Florida students with data science, coding, and AI skills to help understand and address flooding, sea-level rise, and water challenges, while also supporting local environmental organizations through technology assistance and solutions.</p></div></section>
-
-<section><div class="wrap">
-<div class="section-head center"><span class="badge">Our programs</span><h2>What we do</h2><p>Two programs, both free, both built on one idea: students and local environmental organizations can protect what they can measure and see.</p></div>
-<div class="cards">
-<article class="card"><span class="ico" aria-hidden="true">📊</span><span class="tag">Free workshops</span><h3>Data &amp; Coding for Students</h3><p>Beginner-friendly workshops for middle and high schoolers: find free public South Florida data on water quality, temperature, and rainfall, and turn it into charts with code.</p><p style="margin-top:1rem"><a href="workshops.html">Browse workshops &rarr;</a></p></article>
-<article class="card"><span class="ico b" aria-hidden="true">🌱</span><span class="tag sky">For local groups</span><h3>Technology Assistance</h3><p>Websites, data dashboards, and practical guidance on using AI agents and tools to save time, at no cost to local environmental organizations.</p><p style="margin-top:1rem"><a href="community-help.html">Request help &rarr;</a></p></article>
-</div></div></section>
-
-<section class="tint"><div class="wrap">
-<div class="section-head center"><span class="badge">How workshops work</span><h2>From dataset to insight</h2><p>Every workshop follows the same simple path.</p></div>
-<ol class="steps">
-<li><h3>Find</h3>Locate free, trustworthy public data from South Florida agencies and local monitoring stations.</li>
-<li><h3>Clean</h3>Load it with Python or a spreadsheet and fix the messy parts.</li>
-<li><h3>Analyze</h3>Learn to analyze the data and build clear and compelling charts and visuals.</li>
-<li><h3>Share</h3>Publish your work so it informs your friends, your classmates and your community leaders.</li>
-</ol></div></section>
-
-<section><div class="wrap split">
-<div><span class="badge">Why local?</span><h2>Climate change shows up close to home.</h2><p>In South Florida, flooding, water quality, sea-level rise, and extreme heat are not distant headlines. They shape our streets, our coastlines, and the water we depend on. Today's students will live with these changes the longest, and they can help lead the response. Local organizations are also doing vital work with small budgets and few tech resources. EarthBytes grows local data skills in young people and shares them freely.</p></div>
-<div class="stat-grid" style="align-content:start">
-<div class="stat"><span class="ico t" aria-hidden="true" style="margin:0">🎓</span><b>5</b><span>workshops planned</span></div>
-<div class="stat"><span class="ico p" aria-hidden="true" style="margin:0">🌍</span><b>1</b><span>community, ours</span></div>
-</div>
-</div></section>
-
-<section class="tint" id="impact"><div class="wrap">
-<div class="section-head center"><span class="badge">Our impact</span><h2>Making a real difference</h2><p>Every number represents a student who feels more confident using data and technology to protect our environment. [Placeholder numbers: update as results come in.]</p></div>
-<div class="stat-grid five">
-<div class="stat"><span class="ico" aria-hidden="true" style="margin:0">🎓</span><b>[00]</b><span>Students taught</span></div>
-<div class="stat"><span class="ico b" aria-hidden="true" style="margin:0">🗓️</span><b>[00]</b><span>Workshops held</span></div>
-<div class="stat"><span class="ico o" aria-hidden="true" style="margin:0">🌱</span><b>[00]</b><span>Organizations helped</span></div>
-<div class="stat"><span class="ico p" aria-hidden="true" style="margin:0">🤝</span><b>[00]</b><span>Volunteer hours</span></div>
-<div class="stat"><span class="ico t" aria-hidden="true" style="margin:0">📈</span><b>[00]</b><span>Charts and projects published</span></div>
-</div>
-<div class="section-head center" style="margin:3rem auto 1.2rem"><h3 style="font-size:1.5rem">Stories from our community</h3></div>
-<div class="cards">
-<article class="card"><p>"[Testimonial from a student goes here.]"</p><p style="margin-top:.8rem;color:var(--ink);font-weight:600">[Name], student</p></article>
-<article class="card"><p>"[Testimonial from a partner organization goes here.]"</p><p style="margin-top:.8rem;color:var(--ink);font-weight:600">[Name], [Organization]</p></article>
-<article class="card"><p>"[Testimonial from a volunteer goes here.]"</p><p style="margin-top:.8rem;color:var(--ink);font-weight:600">[Name], volunteer</p></article>
-</div></div></section>
-
-<section><div class="wrap"><div class="cta-band">
-<h2>Join the first workshop</h2>
-<p>Students and parents: tell us you're interested and we'll email you when registration opens. Always free, no experience needed.</p>
-<a class="btn" href="workshops.html#updates">Sign up for updates &rarr;</a>
-</div></div></section>
-
-</main>
+<main id="main" class="home">
+<section class="hero"><div class="wrap grid"><div>
+<p class="audience">Delray Beach, Florida</p>
+<h1>Environmental education through data and code.</h1>
+<p class="lead">EarthBytes offers free environmental data and coding workshops for middle and high school students, and free technology assistance for local environmental organizations in South Florida.</p>
+<div class="cta"><a class="btn" href="workshops.html">Explore workshops &rarr;</a><a href="community-help.html">Get technology assistance &rarr;</a></div>
+<p class="note">No coding experience required.</p></div>
+<figure class="field-notes"><div class="field-top">Workshop exercise · Rainfall</div><h2>What can rainfall data tell us?</h2><p>Compare monthly totals, look for patterns and discuss what they mean for our community.</p>
+<svg viewBox="0 0 400 215" role="img" aria-labelledby="rain-title rain-desc"><title id="rain-title">Example monthly rainfall chart</title><desc id="rain-desc">Illustrative rainfall totals in inches: January 2, February 3, March 2.5, April 4, May 6, June 8.</desc>
+<g stroke="#b9c9bc"><path d="M39 24H390M39 61H390M39 98H390M39 135H390M39 172H390"/></g>
+<g fill="#405848" font-size="11" text-anchor="end"><text x="30" y="28">8</text><text x="30" y="65">6</text><text x="30" y="102">4</text><text x="30" y="139">2</text><text x="30" y="176">0</text></g>
+<g fill="#397451"><rect x="52" y="135" width="36" height="37"/><rect x="110" y="116.5" width="36" height="55.5"/><rect x="168" y="125.75" width="36" height="46.25"/><rect x="226" y="98" width="36" height="74"/><rect x="284" y="61" width="36" height="111"/><rect x="342" y="24" width="36" height="148" fill="#173e2b"/></g>
+<g fill="#405848" font-size="11" text-anchor="middle"><text x="70" y="193">Jan</text><text x="128" y="193">Feb</text><text x="186" y="193">Mar</text><text x="244" y="193">Apr</text><text x="302" y="193">May</text><text x="360" y="193">Jun</text></g><text x="39" y="14" fill="#405848" font-size="11">Rainfall (inches)</text></svg>
+<figcaption>Illustrative values, not actual measurements. Students work with public environmental datasets in our workshops.</figcaption></figure></div></section>
+<section class="programs"><div class="wrap"><h2>Our programs</h2><div class="program-grid">
+<article><p class="audience">For students</p><h3>Free workshops</h3><p>Learn to find public data, use Python, build charts and maps, and work responsibly with AI. Designed for beginners in middle and high school.</p><a href="workshops.html">See the curriculum &rarr;</a></article>
+<article><p class="audience">For local organizations</p><h3>Technology assistance</h3><p>Get help with websites, data dashboards, automation and staff training. We help environmental groups choose tools they can maintain themselves.</p><a href="community-help.html">Request assistance &rarr;</a></article></div></div></section>
+<section class="tint"><div class="wrap split"><div><h2>Why South Florida?</h2><p>Flooded streets, rising seas, extreme heat and water quality are everyday concerns here. We want local students to understand these issues through evidence and give community organizations access to useful technology regardless of their budget.</p><a href="about.html">Read our story &rarr;</a></div><div class="local-topics"><h3>Topics we explore</h3><ul><li>Rainfall and flooding</li><li>Water quality</li><li>Temperature and extreme heat</li><li>Sea-level rise</li></ul></div></div></section>
+<section><div class="wrap"><h2>What happens in a workshop?</h2><ol class="steps"><li><h3>Find data</h3>Use public sources such as NOAA and USGS.</li><li><h3>Prepare it</h3>Load a dataset and check missing values and units.</li><li><h3>Analyze it</h3>Write code, compare results and make a chart.</li><li><h3>Explain it</h3>Share what you found and what the data cannot tell you.</li></ol></div></section>
+<section id="impact" class="programs"><div class="wrap split"><div><h2>Our progress</h2><p>EarthBytes is launching. We plan to report workshop attendance, volunteer hours, projects and organizations supported as our programs get underway.</p><a href="get-involved.html">Help us get started &rarr;</a></div><div class="launch-number"><strong>5</strong><p>workshops planned</p><a href="workshops.html">View the curriculum &rarr;</a></div></div></section>
+<section class="closing"><div class="wrap"><div class="cta-band"><div><h2>Join our first workshop</h2><p>Tell us you're interested and we'll email you when registration opens.</p></div><a class="btn" href="workshops.html#updates">Get workshop updates &rarr;</a></div></div></section></main>
 <footer><div class="wrap">
 <div class="cols">
 <div><strong style="color:#fff;font-size:1.1rem">EarthBytes</strong>
 <p>Free data and technology workshops for local middle and high school students, plus tech help for environmental organizations.</p></div>
 <div><strong style="color:#fff">Explore</strong><ul>
-<li><a href="workshops.html">Free workshops</a></li><li><a href="community-help.html">Technology Assistance</a></li><li><a href="about.html">About us</a></li><li><a href="get-involved.html">Get involved</a></li></ul></div>
+<li><a href="workshops.html">Free workshops</a></li><li><a href="community-help.html">Technology assistance</a></li><li><a href="about.html">About us</a></li><li><a href="get-involved.html">Get involved</a></li></ul></div>
 <div><strong style="color:#fff">Contact</strong><ul>
 <li><a href="mailto:hello@earthbytes.org">hello@earthbytes.org</a></li><li>Delray Beach, FL</li></ul></div>
 </div>
-<div class="fine">&copy; <span id="yr">2026</span> EarthBytes. Workshops are always free. [Nonprofit status: add your EIN / 501(c)(3) statement once approved.]</div>
+<div class="fine">&copy; <span id="yr">2026</span> EarthBytes. Workshops are always free.</div>
 </div></footer>
 <script src="assets/site.js"></script>
 </body>

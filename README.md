@@ -6,5 +6,8 @@ Plain static HTML/CSS/JS (no build step), served by GitHub Pages.
 - `index.html`, `workshops.html`, `community-help.html`, `about.html`, `get-involved.html`, `404.html`
 - `assets/style.css`, `assets/site.js`
 
-## To finish before launch
-Search for `[` placeholders (city, founder bio, nonprofit status, age guidelines) and confirm `hello@earthbytes.org` works. Forms open the visitor's email app; swap in a form service later if desired.
+## Before launch
+Confirm the contact mailbox works and review eligibility and nonprofit status. Add verified attendance, project counts and testimonials as programs take place. Forms open the visitor's email app; there is no submission backend.
+
+## Local preview
+Run `python -m http.server 8000` from the repository root and open `http://localhost:8000`.
