@@ -168,3 +168,5 @@ label.check input{width:1.25rem;height:1.25rem;accent-color:var(--primary);paddi
 .hero .wrap>h1{max-width:none;margin:0 0 1.8rem;text-wrap:balance}
 @media(max-width:1000px){.hero .wrap>h1{margin-bottom:1.2rem}}
 .hero .grid{align-items:start}
+.steps-photo{margin:2rem auto 0;max-width:560px}
+.steps-photo img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 6px 20px rgba(11,60,50,.12)}
