@@ -22,3 +22,16 @@ if(line && !matchMedia('(prefers-reduced-motion: reduce)').matches && line.getTo
   line.style.transition='stroke-dashoffset 1.6s ease-out';
   line.style.strokeDashoffset=0;
 }
+
+// Mobile menu toggle
+(function(){
+  var h=document.querySelector('header.site'),b=document.querySelector('.nav-toggle');
+  if(!h||!b) return;
+  b.addEventListener('click',function(){
+    var open=h.classList.toggle('nav-open');
+    b.setAttribute('aria-expanded',open?'true':'false');
+  });
+  document.querySelectorAll('header.site nav a').forEach(function(a){
+    a.addEventListener('click',function(){h.classList.remove('nav-open');b.setAttribute('aria-expanded','false')});
+  });
+})();
