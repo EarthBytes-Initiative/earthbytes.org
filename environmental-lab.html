@@ -37,7 +37,10 @@
 
 <section class="compact" id="projects"><div class="wrap">
 <div class="section-head"><h2>Our Projects</h2></div>
-<div class="cards">
+<div class="cards" style="grid-template-columns:1fr">
+<article class="card" style="display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center">
+<a href="https://recyclesmart.vercel.app/#demo" target="_blank" rel="noopener" style="flex:1 1 320px"><img src="assets/photos/recycle-smart.webp" alt="Try the Recycle Smart demo: upload a photo of an item and get its material predicted" width="1400" height="745" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid rgba(0,0,0,.1);border-radius:10px"></a>
+<div style="flex:1 1 320px"><h3>Recycle Smart</h3><p><strong>Automated recyclable-material classification with computer vision.</strong> Recycle Smart uses image classification to help reduce the contamination caused by incorrectly sorted recyclables. Its five-class classifier distinguishes glass, metal, paperboard, polystyrene plastic, and other recyclable plastic. It combines two TensorFlow/Keras models in an equally weighted probability ensemble and assigns each image to the class with the highest combined score.</p><p style="margin-top:1rem"><a href="https://recyclesmart.vercel.app/#demo" target="_blank" rel="noopener">Try the demo &rarr;</a></p></div></article>
 <article class="card"><span class="ico " aria-hidden="true">🗺️</span><span class="tag">Coming soon</span><h3>Flood Map</h3><p>[Project description, map preview, and link go here.]</p></article>
 </div></div></section>
 
