@@ -1,9 +1,9 @@
 # earthbytes.org
-Official website for EarthBytes, a nonprofit offering free data and coding workshops and tech help for local environmental organizations.
+Official website for EarthBytes, a nonprofit offering free data and coding workshops and an Environmental Laboratory that builds technology for environmental action.
 
 Plain static HTML/CSS/JS (no build step), served by GitHub Pages.
 
-- `index.html`, `workshops.html`, `community-help.html`, `about.html`, `get-involved.html`, `404.html`
+- `index.html`, `workshops.html`, `environmental-lab.html`, `about.html`, `get-involved.html`, `404.html`
 - `assets/style.css`, `assets/site.js`
 
 ## To finish before launch
